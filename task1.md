@@ -108,7 +108,7 @@ Open the forwarded port (Codespaces "Ports" tab) and confirm the page loads.
 Here is the default Next.js starter page you should see:
 
 > [SCREENSHOT PLACEHOLDER — After running the dev server, capture the Next.js starter page and save a screenshot here.]
-
+![Next.js starter page](image.png)
 
 
 ### Add a minimal UI 
@@ -140,6 +140,7 @@ This component is the starting page of the AI Summary App. When the page loads, 
 Visit the app in your browser again to verify the changes took effect.
 
 > [SCREENSHOT PLACEHOLDER — After updating `app/page.tsx`, capture a screenshot of the minimal UI and save it here.]
+![changed page](image-1.png)
 
 Start a new terminal
 Let's commit this frontend scaffold as our first feature:
@@ -167,6 +168,9 @@ vercel login
 ```
 
 > [SCREENSHOT PLACEHOLDER — After logging into Vercel (or running `vercel login`), capture the login prompt and save a screenshot here.]
+![login code](image-4.png)
+![vercel login](image-2.png)
+![login prompt](image-3.png)
 
 Now deploy the app from the `my-app/` folder
 
@@ -237,6 +241,7 @@ You should see:
 
 `{"ok": true, "message": "Next.js backend is running"}`.
 
+My url: https://my-app-pink-one-36.vercel.app/api/health
 
 
 ### Deploy to Vercel
@@ -317,7 +322,7 @@ Open `http://localhost:3000` and click the **Check backend** button. It should r
 Example output:
 
 > [SCREENSHOT PLACEHOLDER — After clicking the backend check button, capture the health-check output and save a screenshot here.]
-
+![check button](image-5.png)
 
 **Commit checkpoint:**
 

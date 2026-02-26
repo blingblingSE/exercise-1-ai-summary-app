@@ -14,7 +14,13 @@ Test the app in your local development environment, then deploy the app to Verce
 **Steps with major screenshots:**
 
 > [your steps and screenshots go here]
-
+1. Supabase Storage
+![Supabase Storage](image-6.png)
+2. Local Localhost Page
+![Local Localhost Page](image-7.png)
+3. The list of files in the Documents bucket in Supabase Storage
+![Documents bucket](image-8.png)
+4. 
 ## Section 7: AI Summary for documents
 **Requirements:**  
 - **Note:** The detailed requirement will be discussed in week 4 lecture.

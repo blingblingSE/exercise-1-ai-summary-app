@@ -14,13 +14,16 @@ Test the app in your local development environment, then deploy the app to Verce
 **Steps with major screenshots:**
 
 > [your steps and screenshots go here]
-1. Supabase Storage
+
+**1. Supabase Storage**
 ![Supabase Storage](image-6.png)
-2. Local Localhost Page
+**2. Local Tset Page**
 ![Local Localhost Page](image-7.png)
-3. The list of files in the Documents bucket in Supabase Storage
+**3. The list of files in the Documents bucket in Supabase Storage**
 ![Documents bucket](image-8.png)
-4. 
+**4. Vercel Online**
+![Vercel Online](image-9.png)
+
 ## Section 7: AI Summary for documents
 **Requirements:**  
 - **Note:** The detailed requirement will be discussed in week 4 lecture.
@@ -37,6 +40,30 @@ Test the app in your local development environment, then deploy the app to Verce
 
 > [your steps and screenshots go here]
 
+**1. Add AI Summary Function for documents**
+![AI Summary](image-10.png)
+**2. Show the Summary (GPT-4.1)**
+
+2.1 Choose the GPT-4.1 Model
+![GPT-4.1](image-11.png)
+2.2 I also add deepseekv3.2 model
+![deepseek](image-12.png)
+
+**So, we can choose the models for AI Summary function.**
+![Show function](image-13.png)
+
+**3. Some Tricky and Edge Tests**
+
+3.1 Upload an empty file
+![empty file](image-15.png)
+3.2 Retries and prompts and behaviors after a timeout when the network is slow or fails
+![Timeout](image-16.png)
+
+
+**4. Vercel Online**
+
+This can see the content of the AI Summary.
+![AI summary content](image-14.png)
 
 ## Section 8: Database Integration with Supabase  
 **Requirements:**  
@@ -50,8 +77,25 @@ Test the app in your local development environment, then deploy the app to Verce
 
 > [your steps and screenshots go here]
 
+**1. Supabase SQL Editor**
+![Supabase SQL Editor](image-17.png)
+
+**2. Supabase Table Editor**
+![Table Editor](image-18.png)
+This contains the Post-deployment testing of Vercel.
+
 
 ## Section 9: Additional Features [OPTIONAL]
 Implement at least one additional features that you think is useful that can better differentiate your app from others. Describe the feature that you have implemented and provide a screenshot of your app with the new feature.
 
 > [Description of your additional features with screenshot goes here]
+
+**1. AI summarizes language selection**
+
+When generating an AI summary, users can choose the output language: English, Chinese, or Cantonese. After selection, the AI will generate a Summary based on the chosen language (simplified Chinese, Traditional Cantonese, and Cantonese terms), and display it in the AI Summary panel on the right.
+![AI summarizes language selection](image-19.png)
+![Show](image-20.png)
+**2. AI summarizes history**
+
+Each generated summary will be written to the database (summary_history). In the AI Summary panel, you can expand "Show summary history" to view the past summary records of this file (including generation time and language), and you can expand/collapse individual records to view the full text.
+![AI summarizes history](image-21.png)
